@@ -310,6 +310,17 @@ export const formations = [
       "Vous protéger et vous nettoyer après un soin : l'hygiène de pratique qu'on oublie souvent d'enseigner",
       "Savoir ce que vous ne devez pas faire : les limites, les cas à renvoyer vers un médecin",
     ],
+    /**
+     * Support de cours PDF, servi aux seuls élèves connectés par
+     * /formation/espace/[levelId]/support. Fichier dans private/formation/,
+     * régénéré par assets/formation/generer.mjs.
+     */
+    support: {
+      file: "niveau-1-support-de-cours.pdf",
+      downloadName: "Veronique-Kaba-Formation-Magnetisme-niveau-1.pdf",
+      label: "Support de cours",
+      description: "Les exercices, l'ancrage, la protection et ta routine, à garder sous la main (PDF, 5 pages).",
+    },
     /** Leçons vidéo — remplies par Véronique (video: null = à venir) */
     lessons: [
       { id: "n1-01", title: "Bienvenue & ce que vous allez apprendre", duration: "à venir", summary: "Tour d'horizon de la formation et de l'état d'esprit.", video: { type: "mp4", src: "/videos/bienvenue.mp4" } },
@@ -356,6 +367,7 @@ export const formations = [
     outcomes: [
       "Programme détaillé à venir",
     ],
+    support: null,
     lessons: [],
   },
 ] as const;

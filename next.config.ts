@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Supports de cours PDF (hors public/) : embarqués dans la fonction serveur
+  // qui les sert aux seuls élèves connectés.
+  outputFileTracingIncludes: {
+    "/formation/espace/**": ["./private/formation/**"],
+  },
   images: {
     remotePatterns: [],
     // AVIF puis WebP : Next sert le format le plus léger supporté par le
