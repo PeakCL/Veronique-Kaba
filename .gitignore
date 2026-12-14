@@ -43,3 +43,6 @@ next-env.d.ts
 /assets/archive/
 /assets/inbox/*
 !/assets/inbox/.gitkeep
+
+# netlify cli (lien local au site)
+/.netlify
