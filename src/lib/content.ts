@@ -341,23 +341,23 @@ export const formations = [
         body: [
           {
             kind: "p",
-            text: "Bienvenue dans ton espace. Tu retrouves ici l'essentiel de la formation, à revoir à ton rythme, autant de fois que tu le souhaites.",
+            text: "Bienvenue dans ton espace. Tu y retrouves l'essentiel de la formation, que tu peux revoir à ton rythme, aussi souvent que tu le souhaites.",
           },
           {
             kind: "callout",
             tone: "info",
-            title: "Si tu doutes",
-            text: "Avant ou pendant un soin, souviens-toi de ton expérience avec le magnétisme : ce que tu as ressenti dans le fruit, la partie positive comme la partie négative.",
+            title: "Si le doute s'installe",
+            text: "Avant ou pendant un soin, repense à ta première expérience du magnétisme : ce que tu as senti dans le fruit, aussi bien la part positive que la part négative. Ce souvenir te rappelle que ton ressenti est bien réel.",
           },
           {
             kind: "p",
-            text: "Que tu en fasses un métier ou que tu souhaites simplement te soigner (ou soigner ta famille, tes animaux), l'essentiel est ailleurs : ton chemin s'ouvrira de lui-même à force de pratiquer, pratiquer, et encore pratiquer.",
+            text: "Que tu veuilles en faire ton métier ou simplement te soigner, soigner tes proches ou tes animaux, l'essentiel est ailleurs : ton chemin s'ouvrira de lui-même, à force de pratiquer, encore et encore.",
           },
           {
             kind: "callout",
             tone: "tip",
-            title: "Conseil forme & vibration",
-            text: "Prends quelques minutes, une ou plusieurs fois par semaine, pour refaire l'exercice de la balle énergétique et remonter les énergies dans tes chakras. Tu resteras protégée, en forme, avec un taux vibratoire haut.",
+            title: "Garder la forme et de belles vibrations",
+            text: "Prends quelques minutes, une à plusieurs fois par semaine, pour refaire l'exercice de la balle énergétique et faire remonter l'énergie dans tes chakras. Tu resteras ainsi protégé·e, en pleine forme et avec un taux vibratoire élevé.",
           },
         ],
       },
@@ -369,25 +369,33 @@ export const formations = [
         video: null,
         body: [
           {
+            kind: "p",
+            text: "C'est le tout premier exercice, celui par lequel on commence toujours. Son but est simple : sentir ton magnétisme entre tes mains, sans jamais forcer. Il n'y a pas de bonne ni de mauvaise sensation, seulement la tienne, qui s'affine avec la pratique.",
+          },
+          {
             kind: "list",
             items: [
               {
                 label: "Le principe",
-                text: "Dans tes mains, imagine une balle remplie d'une couleur claire (beige, rose, dorée...).",
+                text: "Place tes mains l'une face à l'autre et imagine entre elles une balle remplie d'une couleur claire et douce : beige, rose ou dorée.",
               },
               {
                 label: "Comment faire",
-                text: "Appuie doucement dessus pour activer ton magnétisme. Reste bien concentrée et prends quelques respirations profondes pour faciliter son arrivée et fluidifier le passage de l'énergie d'une main à l'autre.",
+                text: "Appuie doucement dessus, comme si tu la comprimais, pour activer ton magnétisme. Reste bien concentré·e et respire profondément : ta respiration facilite l'arrivée de l'énergie et fluidifie son passage d'une main à l'autre.",
               },
               {
-                label: "Astuce",
-                text: "À recommencer autant de fois que tu veux ! Plus tu actives ton magnétisme, plus tu le ressens à la longue. Amuse-toi.",
+                label: "L'astuce",
+                text: "Recommence autant de fois que tu le veux. Plus tu cherches à activer ton magnétisme, plus tu le ressens nettement avec le temps. Et surtout, amuse-toi.",
               },
               {
                 label: "Le meilleur entraînement",
-                text: "La famille, les amis, tes plantes, un enfant, un animal...",
+                text: "Entraîne-toi partout et sur tout le monde : ta famille, tes amis, tes plantes, un enfant, un animal.",
               },
             ],
+          },
+          {
+            kind: "p",
+            text: "Si tu ne sens rien les premières fois, c'est tout à fait normal. Recommence tranquillement, sans attente : le ressenti vient avec la répétition.",
           },
         ],
       },
@@ -400,31 +408,31 @@ export const formations = [
         body: [
           {
             kind: "p",
-            text: "Fini le temps où les guérisseurs sacrifiaient toute leur énergie à soigner sans se protéger. On commence par se nettoyer énergétiquement soi-même, pour rester en forme et surtout avant un soin.",
+            text: "Avant d'apprendre à soigner les autres, on apprend à prendre soin de soi. Fini le temps où les guérisseurs épuisaient toute leur énergie à soigner sans jamais se protéger. Avant chaque soin, commence toujours par te nettoyer énergétiquement : c'est la condition pour rester en forme.",
           },
           {
             kind: "p",
-            text: "Assise et détendue, après quelques respirations : tu sais maintenant où se trouvent tes 7 chakras principaux.",
+            text: "Installe-toi, assis·e et détendu·e, après quelques respirations. Tu sais désormais situer tes sept chakras principaux.",
           },
           {
             kind: "steps",
             items: [
-              "Avec deux doigts, tourne tout doucement dans le sens des aiguilles d'une montre, en comptant 6 temps.",
-              "Pars du chakra racine (en bas de l'épine dorsale) et remonte ainsi sur tous les chakras.",
-              "Répète dans l'autre sens, du chakra racine jusqu'au chakra coronal (prends bien ton temps, sur 6 temps).",
+              "Pose deux doigts sur ton chakra et tourne tout doucement, dans le sens des aiguilles d'une montre, en comptant jusqu'à six.",
+              "Commence par le chakra racine, à la base de la colonne, puis remonte chakra après chakra de la même façon.",
+              "Recommence ensuite dans l'autre sens, du chakra racine jusqu'au chakra coronal, toujours en prenant ton temps sur six temps.",
             ],
           },
           {
             kind: "callout",
             tone: "info",
-            title: "Résultat",
-            text: "Tu te sentiras plus alignée, les idées plus claires et les émotions plus calmes.",
+            title: "Le résultat",
+            text: "Tu te sens plus aligné·e, les idées plus claires et les émotions apaisées.",
           },
           {
             kind: "callout",
             tone: "tip",
-            title: "Quand le faire",
-            text: "En cas de forte émotion, de fatigue, ou d'un besoin d'ancrage quand on est « trop dans le mental ».",
+            title: "Quand le pratiquer",
+            text: "Dès qu'une émotion forte te traverse, en cas de fatigue, ou quand tu as besoin de t'ancrer parce que tu es « trop dans le mental ».",
           },
         ],
       },
@@ -436,17 +444,21 @@ export const formations = [
         video: null,
         body: [
           {
+            kind: "p",
+            text: "Une séance suit toujours le même fil : tu t'y prépares, tu soignes, puis tu te nettoies. C'est ce cadre qui rend le soin fluide et sûr, pour la personne accompagnée comme pour toi.",
+          },
+          {
             kind: "callout",
             tone: "info",
-            title: "En vidéo",
-            text: "Le déroulé complet d'une séance se montre en vidéo. Voici la trame à garder en tête à chaque soin.",
+            title: "Montré en vidéo",
+            text: "Le déroulé complet, de l'ouverture à la fermeture, se découvre en vidéo. En attendant, garde cette trame en tête à chaque soin.",
           },
           {
             kind: "steps",
             items: [
-              "Avant : nettoie tes chakras.",
-              "Avant le soin : fais ton ancrage et jette à la terre.",
-              "Après le soin : nettoie-toi.",
+              "Avant tout, nettoie tes chakras.",
+              "Juste avant le soin, fais ton ancrage et jette à la terre les énergies dont tu n'as pas besoin.",
+              "Une fois le soin terminé, nettoie-toi à ton tour.",
             ],
           },
         ],
@@ -458,35 +470,42 @@ export const formations = [
         summary: "L'ancrage, le nettoyage après un soin et les pierres de protection.",
         video: null,
         body: [
+          {
+            kind: "p",
+            text: "Se protéger n'est pas un détail : c'est ce qui te permet de pratiquer longtemps, sans t'épuiser. Voici les gestes simples à adopter avant et après chaque soin.",
+          },
           { kind: "h", text: "L'ancrage" },
           {
             kind: "p",
-            text: "Assise, les pieds au sol, prends 3 grandes respirations. On appelle et on remercie les esprits de la terre :",
+            text: "Assis·e, les pieds bien à plat sur le sol, prends trois grandes respirations. Tu vas appeler les esprits de la terre et les remercier :",
           },
           {
             kind: "quote",
-            text: "Au nom de Je Suis qui Je Suis, je fais appel aux esprits de la terre. Chers esprits de la terre, je vous salue et vous remercie de me relier au cœur de la terre ma mère, maintenant.",
+            text: "Au nom de Je Suis qui Je Suis, je fais appel aux esprits de la terre. Chers esprits de la terre, je vous salue et vous remercie de me relier au cœur de la terre, ma mère, maintenant.",
           },
-          { kind: "p", text: "Respire ensuite 3 fois pour bien sentir ton ancrage." },
+          {
+            kind: "p",
+            text: "Respire encore trois fois pour bien sentir ton ancrage s'installer.",
+          },
           { kind: "h", text: "Se nettoyer après un soin" },
           {
             kind: "list",
             items: [
               {
                 label: "L'eau",
-                text: "Lave tes mains sous l'eau fraîche ou froide pour couper ton magnétisme, en disant mentalement ou à voix haute : « Que tout reparte en belle lumière. »",
+                text: "Passe tes mains sous l'eau fraîche ou froide pour couper ton magnétisme, en disant, mentalement ou à voix haute : « Que tout reparte en belle lumière. »",
               },
               {
                 label: "Le sel",
-                text: "Si tu ne te sens pas en forme, prends une douche avec du gros sel de mer mélangé à ton gel douche et un gant de toilette (très efficace, et tu gagnes un bon gommage).",
+                text: "Si tu te sens lourd·e ou fatigué·e, prends une douche en mélangeant du gros sel de mer à ton gel douche, avec un gant de toilette. C'est très efficace, et tu y gagnes un bon gommage.",
               },
               {
                 label: "La nature",
-                text: "Va dans un bois et pose tes mains sur un arbre (effet immédiat). Demande-lui de te purifier des énergies lourdes, puis respire profondément quelques secondes à 1 minute.",
+                text: "Va en forêt et pose tes mains sur un arbre : l'effet est immédiat. Demande-lui de te purifier des énergies lourdes, puis respire profondément pendant quelques secondes à une minute.",
               },
               {
                 label: "L'intérieur",
-                text: "Purifie tes pièces et tes vêtements. Sauge blanche, ou sauge blanche liquide ajoutée à la lessive (5 à 7 gouttes).",
+                text: "Pense aussi à purifier tes pièces et tes vêtements avec de la sauge blanche. Tu peux aussi l'utiliser sous forme liquide, à ajouter à ta lessive, à raison de cinq à sept gouttes.",
               },
             ],
           },
@@ -499,26 +518,27 @@ export const formations = [
             kind: "list",
             items: [
               {
-                label: "Pour soi",
-                text: "L'obsidienne ou la labradorite, à passer sur les mains après un soin pour se nettoyer des énergies basses.",
+                label: "Pour toi",
+                text: "L'obsidienne ou la labradorite : passe-les sur tes mains après un soin pour te libérer des énergies basses.",
               },
               {
                 label: "Pour un lieu",
-                text: "Pour une chambre d'enfant, l'œil du tigre ou l'œil du taureau sont très puissants.",
+                text: "Pour protéger une pièce, comme une chambre d'enfant, l'œil du tigre et l'œil du taureau sont très puissants.",
               },
             ],
           },
           {
             kind: "callout",
             tone: "info",
-            title: "À retenir",
-            text: "La plus grande protection : être consciente de qui tu es (tes corps subtils) et te créer une routine simple : nettoyer tes chakras, t'ancrer avant un soin, te nettoyer après.",
+            title: "L'essentiel à retenir",
+            text: "Ta plus grande protection, c'est d'avoir conscience de qui tu es, de tes corps subtils, et de t'être donné une routine simple : nettoyer tes chakras, t'ancrer avant chaque soin, te nettoyer après.",
           },
           {
             kind: "p",
-            text: "Voilà, tu as toutes les clefs de mes années de recherche et de pratique pour magnétiser sereinement. Bonne pratique, et je reste à ton écoute pour la moindre question.",
+            text: "Tu as maintenant toutes les clefs de mes années de recherche et de pratique pour magnétiser sereinement. Belle pratique à toi, et n'hésite jamais à revenir vers moi à la moindre question ou hésitation.",
           },
         ],
+
       },
     ],
   },
