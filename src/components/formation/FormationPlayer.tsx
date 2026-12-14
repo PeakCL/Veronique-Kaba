@@ -5,6 +5,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, PlayCircle, CheckCircle2 } from "lucide-react";
 import type { FormationLesson } from "@/lib/content";
 import { VideoEmbed } from "@/components/formation/VideoEmbed";
+import { LessonBody } from "@/components/formation/LessonBody";
 
 /**
  * Lecteur de formation : les leçons (courtes vidéos) s'enchaînent dans l'ordre.
@@ -53,6 +54,10 @@ export function FormationPlayer({ lessons }: { lessons: readonly FormationLesson
               </h2>
               <p className="text-sm text-ink/60">{current.duration}</p>
               <p className="mt-3 text-sm leading-relaxed text-ink/80">{current.summary}</p>
+
+              {current.body && current.body.length > 0 && (
+                <LessonBody blocks={current.body} />
+              )}
             </div>
           </motion.div>
         </AnimatePresence>

@@ -281,6 +281,17 @@ export const formations = [
       "Format court de 2 h, en visio ou en présentiel",
     ],
     prerequisites: "Aucun prérequis. Ni diplôme, ni expérience, ni « don » préalable.",
+    /**
+     * Support de cours PDF, réservé à l'espace du niveau. Le fichier est stocké
+     * dans `private/formation/` et servi uniquement par l'API authentifiée
+     * `/api/formation/niveau-1/support` (jamais par une URL publique).
+     */
+    supportDoc: {
+      title: "Fiche récap à imprimer (PDF)",
+      description:
+        "Les essentiels de la formation sur une fiche, à garder sous la main et à imprimer. Le contenu détaillé est dans les leçons ci-dessous.",
+      filename: "magnetisme-niveau-1.pdf",
+    },
     forWhom: [
       {
         emoji: "🌱",
@@ -310,13 +321,205 @@ export const formations = [
       "Vous protéger et vous nettoyer après un soin : l'hygiène de pratique qu'on oublie souvent d'enseigner",
       "Savoir ce que vous ne devez pas faire : les limites, les cas à renvoyer vers un médecin",
     ],
-    /** Leçons vidéo — remplies par Véronique (video: null = à venir) */
+    /**
+     * Leçons de la formation. Chaque leçon a un emplacement vidéo (`video`) et
+     * un support écrit (`body`). Tant que la vidéo n'est pas tournée, mettre
+     * `video: null` : la leçon affiche « vidéo bientôt » et reste utile grâce
+     * au texte. Pour publier une vidéo, remplacer `null` par
+     * `{ type: "youtube" | "vimeo" | "mp4", src }` : rien d'autre à changer.
+     *
+     * Le texte reprend la fiche « Les Essentiels à Retenir » de Véronique et
+     * sert de trame pour organiser et tourner les vidéos, leçon par leçon.
+     */
     lessons: [
-      { id: "n1-01", title: "Bienvenue & ce que vous allez apprendre", duration: "à venir", summary: "Tour d'horizon de la formation et de l'état d'esprit.", video: { type: "mp4", src: "/videos/bienvenue.mp4" } },
-      { id: "n1-02", title: "Réveiller le ressenti dans les paumes", duration: "à venir", summary: "Premiers exercices pour percevoir la chaleur et les picotements.", video: null },
-      { id: "n1-03", title: "Les centres bio-énergétiques", duration: "à venir", summary: "Repérer les centres et faire un scan avant un soin.", video: null },
-      { id: "n1-04", title: "Dérouler une séance complète", duration: "à venir", summary: "Structure d'un soin, de l'ouverture à la fermeture énergétique.", video: null },
-      { id: "n1-05", title: "Se protéger & se nettoyer", duration: "à venir", summary: "L'hygiène de pratique après un soin.", video: null },
+      {
+        id: "n1-01",
+        title: "Bienvenue & état d'esprit",
+        duration: "à venir",
+        summary: "Tour d'horizon de la formation et de l'état d'esprit à garder.",
+        video: { type: "mp4", src: "/videos/bienvenue.mp4" },
+        body: [
+          {
+            kind: "p",
+            text: "Bienvenue dans ton espace. Tu retrouves ici l'essentiel de la formation, à revoir à ton rythme, autant de fois que tu le souhaites.",
+          },
+          {
+            kind: "callout",
+            tone: "info",
+            title: "Si tu doutes",
+            text: "Avant ou pendant un soin, souviens-toi de ton expérience avec le magnétisme : ce que tu as ressenti dans le fruit, la partie positive comme la partie négative.",
+          },
+          {
+            kind: "p",
+            text: "Que tu en fasses un métier ou que tu souhaites simplement te soigner (ou soigner ta famille, tes animaux), l'essentiel est ailleurs : ton chemin s'ouvrira de lui-même à force de pratiquer, pratiquer, et encore pratiquer.",
+          },
+          {
+            kind: "callout",
+            tone: "tip",
+            title: "Conseil forme & vibration",
+            text: "Prends quelques minutes, une ou plusieurs fois par semaine, pour refaire l'exercice de la balle énergétique et remonter les énergies dans tes chakras. Tu resteras protégée, en forme, avec un taux vibratoire haut.",
+          },
+        ],
+      },
+      {
+        id: "n1-02",
+        title: "La balle énergétique",
+        duration: "à venir",
+        summary: "Premier exercice pour activer et ressentir son magnétisme dans les paumes.",
+        video: null,
+        body: [
+          {
+            kind: "list",
+            items: [
+              {
+                label: "Le principe",
+                text: "Dans tes mains, imagine une balle remplie d'une couleur claire (beige, rose, dorée...).",
+              },
+              {
+                label: "Comment faire",
+                text: "Appuie doucement dessus pour activer ton magnétisme. Reste bien concentrée et prends quelques respirations profondes pour faciliter son arrivée et fluidifier le passage de l'énergie d'une main à l'autre.",
+              },
+              {
+                label: "Astuce",
+                text: "À recommencer autant de fois que tu veux ! Plus tu actives ton magnétisme, plus tu le ressens à la longue. Amuse-toi.",
+              },
+              {
+                label: "Le meilleur entraînement",
+                text: "La famille, les amis, tes plantes, un enfant, un animal...",
+              },
+            ],
+          },
+        ],
+      },
+      {
+        id: "n1-03",
+        title: "Nettoyer et harmoniser ses chakras",
+        duration: "à venir",
+        summary: "Repérer ses 7 chakras et les nettoyer, surtout avant un soin.",
+        video: null,
+        body: [
+          {
+            kind: "p",
+            text: "Fini le temps où les guérisseurs sacrifiaient toute leur énergie à soigner sans se protéger. On commence par se nettoyer énergétiquement soi-même, pour rester en forme et surtout avant un soin.",
+          },
+          {
+            kind: "p",
+            text: "Assise et détendue, après quelques respirations : tu sais maintenant où se trouvent tes 7 chakras principaux.",
+          },
+          {
+            kind: "steps",
+            items: [
+              "Avec deux doigts, tourne tout doucement dans le sens des aiguilles d'une montre, en comptant 6 temps.",
+              "Pars du chakra racine (en bas de l'épine dorsale) et remonte ainsi sur tous les chakras.",
+              "Répète dans l'autre sens, du chakra racine jusqu'au chakra coronal (prends bien ton temps, sur 6 temps).",
+            ],
+          },
+          {
+            kind: "callout",
+            tone: "info",
+            title: "Résultat",
+            text: "Tu te sentiras plus alignée, les idées plus claires et les émotions plus calmes.",
+          },
+          {
+            kind: "callout",
+            tone: "tip",
+            title: "Quand le faire",
+            text: "En cas de forte émotion, de fatigue, ou d'un besoin d'ancrage quand on est « trop dans le mental ».",
+          },
+        ],
+      },
+      {
+        id: "n1-04",
+        title: "Dérouler une séance complète",
+        duration: "à venir",
+        summary: "La trame d'un soin, de l'ouverture à la fermeture énergétique.",
+        video: null,
+        body: [
+          {
+            kind: "callout",
+            tone: "info",
+            title: "En vidéo",
+            text: "Le déroulé complet d'une séance se montre en vidéo. Voici la trame à garder en tête à chaque soin.",
+          },
+          {
+            kind: "steps",
+            items: [
+              "Avant : nettoie tes chakras.",
+              "Avant le soin : fais ton ancrage et jette à la terre.",
+              "Après le soin : nettoie-toi.",
+            ],
+          },
+        ],
+      },
+      {
+        id: "n1-05",
+        title: "Ancrage, protection & nettoyage",
+        duration: "à venir",
+        summary: "L'ancrage, le nettoyage après un soin et les pierres de protection.",
+        video: null,
+        body: [
+          { kind: "h", text: "L'ancrage" },
+          {
+            kind: "p",
+            text: "Assise, les pieds au sol, prends 3 grandes respirations. On appelle et on remercie les esprits de la terre :",
+          },
+          {
+            kind: "quote",
+            text: "Au nom de Je Suis qui Je Suis, je fais appel aux esprits de la terre. Chers esprits de la terre, je vous salue et vous remercie de me relier au cœur de la terre ma mère, maintenant.",
+          },
+          { kind: "p", text: "Respire ensuite 3 fois pour bien sentir ton ancrage." },
+          { kind: "h", text: "Se nettoyer après un soin" },
+          {
+            kind: "list",
+            items: [
+              {
+                label: "L'eau",
+                text: "Lave tes mains sous l'eau fraîche ou froide pour couper ton magnétisme, en disant mentalement ou à voix haute : « Que tout reparte en belle lumière. »",
+              },
+              {
+                label: "Le sel",
+                text: "Si tu ne te sens pas en forme, prends une douche avec du gros sel de mer mélangé à ton gel douche et un gant de toilette (très efficace, et tu gagnes un bon gommage).",
+              },
+              {
+                label: "La nature",
+                text: "Va dans un bois et pose tes mains sur un arbre (effet immédiat). Demande-lui de te purifier des énergies lourdes, puis respire profondément quelques secondes à 1 minute.",
+              },
+              {
+                label: "L'intérieur",
+                text: "Purifie tes pièces et tes vêtements. Sauge blanche, ou sauge blanche liquide ajoutée à la lessive (5 à 7 gouttes).",
+              },
+            ],
+          },
+          { kind: "h", text: "Les pierres de protection" },
+          {
+            kind: "p",
+            text: "Beaucoup de guérisseurs portent une pierre pendant un soin. Le choix dépend de tes croyances et de tes connaissances en lithothérapie.",
+          },
+          {
+            kind: "list",
+            items: [
+              {
+                label: "Pour soi",
+                text: "L'obsidienne ou la labradorite, à passer sur les mains après un soin pour se nettoyer des énergies basses.",
+              },
+              {
+                label: "Pour un lieu",
+                text: "Pour une chambre d'enfant, l'œil du tigre ou l'œil du taureau sont très puissants.",
+              },
+            ],
+          },
+          {
+            kind: "callout",
+            tone: "info",
+            title: "À retenir",
+            text: "La plus grande protection : être consciente de qui tu es (tes corps subtils) et te créer une routine simple : nettoyer tes chakras, t'ancrer avant un soin, te nettoyer après.",
+          },
+          {
+            kind: "p",
+            text: "Voilà, tu as toutes les clefs de mes années de recherche et de pratique pour magnétiser sereinement. Bonne pratique, et je reste à ton écoute pour la moindre question.",
+          },
+        ],
+      },
     ],
   },
   {
@@ -341,6 +544,7 @@ export const formations = [
       "Accès à l'espace membre (vidéos) dédié",
     ],
     prerequisites: "Avoir suivi le Niveau 1 (ou une pratique équivalente).",
+    supportDoc: null,
     forWhom: [
       {
         emoji: "🚀",
@@ -475,6 +679,24 @@ export type LessonVideo =
   | { type: "vimeo"; src: string }
   | { type: "mp4"; src: string };
 
+/**
+ * Bloc de contenu écrit d'une leçon. Permet d'afficher le support de cours
+ * directement dans la page (sous la vidéo), de façon lisible et responsive :
+ *  - p       : paragraphe
+ *  - h       : sous-titre à l'intérieur de la leçon
+ *  - list    : liste à puces, chaque item avec un intitulé optionnel en gras
+ *  - steps   : étapes numérotées
+ *  - quote   : citation / formule à dire (encadré)
+ *  - callout : encadré « astuce » (tip) ou « info »
+ */
+export type LessonBlock =
+  | { kind: "p"; text: string }
+  | { kind: "h"; text: string }
+  | { kind: "list"; items: readonly { label?: string; text: string }[] }
+  | { kind: "steps"; items: readonly string[] }
+  | { kind: "quote"; text: string }
+  | { kind: "callout"; tone: "tip" | "info"; title: string; text: string };
+
 /** Type d'une leçon vidéo d'un niveau de formation. */
 export type FormationLesson = {
   id: string;
@@ -482,5 +704,7 @@ export type FormationLesson = {
   duration: string;
   summary: string;
   video: LessonVideo | null;
+  /** Support de cours écrit, affiché sous la vidéo (optionnel). */
+  body?: readonly LessonBlock[];
 };
 export type Formation = (typeof formations)[number];

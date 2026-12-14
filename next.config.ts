@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Le support de cours PDF vit dans `private/` (hors `public/`). Il faut
+  // l'embarquer dans la fonction serverless qui le sert, sinon `fs.readFile`
+  // échoue en production (le fichier n'est pas tracé automatiquement).
+  outputFileTracingIncludes: {
+    "/api/formation/[levelId]/support": ["./private/formation/**"],
+  },
   images: {
     remotePatterns: [],
     // AVIF puis WebP : Next sert le format le plus léger supporté par le
