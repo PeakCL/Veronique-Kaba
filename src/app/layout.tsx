@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Baloo_2, Bangers, Caveat, Nunito } from "next/font/google";
+import localFont from "next/font/local";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { MobileCTABar } from "@/components/layout/MobileCTABar";
@@ -10,27 +10,36 @@ import { localBusinessJsonLd, personJsonLd, websiteJsonLd } from "@/lib/seo";
 import { site } from "@/lib/content";
 import "./globals.css";
 
-const baloo = Baloo_2({
-  weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
+// Polices auto-hébergées (woff2 latin dans src/fonts/, voir
+// scripts/download-fonts.mjs). next/font/local n'effectue aucun fetch réseau
+// au build, contrairement à next/font/google : builds fiables et reproductibles.
+const baloo = localFont({
+  src: "../fonts/baloo2-latin.woff2",
+  weight: "400 700",
   variable: "--font-display",
+  display: "swap",
 });
 
-const nunito = Nunito({
-  subsets: ["latin"],
+const nunito = localFont({
+  src: "../fonts/nunito-latin.woff2",
+  weight: "200 1000",
   variable: "--font-body",
+  display: "swap",
 });
 
-const caveat = Caveat({
-  subsets: ["latin"],
+const caveat = localFont({
+  src: "../fonts/caveat-latin.woff2",
+  weight: "400 700",
   variable: "--font-hand",
+  display: "swap",
 });
 
 // Lettrage des onomatopées de BD (« Fshhh… », « Plic ! »)
-const bangers = Bangers({
+const bangers = localFont({
+  src: "../fonts/bangers-400-latin.woff2",
   weight: "400",
-  subsets: ["latin"],
   variable: "--font-sfx",
+  display: "swap",
 });
 
 // URL canonique de production. La variable d'env reste prioritaire (preview, staging),

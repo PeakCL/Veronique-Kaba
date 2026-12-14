@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { Cormorant_Garamond, Jost } from "next/font/google";
+import localFont from "next/font/local";
 import { CardBack, CardFront, FlipCard } from "@/components/presentation/BusinessCard";
 import styles from "./presentation.module.css";
 
@@ -10,17 +10,23 @@ import styles from "./presentation.module.css";
  * non indexée et absente du sitemap.
  */
 
-const serif = Cormorant_Garamond({
-  weight: ["400", "500"],
-  style: ["normal", "italic"],
-  subsets: ["latin"],
+// Polices auto-hébergées (voir src/fonts/ et scripts/download-fonts.mjs).
+const serif = localFont({
+  src: [
+    { path: "../../fonts/cormorant-400-latin.woff2", weight: "400", style: "normal" },
+    { path: "../../fonts/cormorant-400-italic-latin.woff2", weight: "400", style: "italic" },
+    { path: "../../fonts/cormorant-500-latin.woff2", weight: "500", style: "normal" },
+    { path: "../../fonts/cormorant-500-italic-latin.woff2", weight: "500", style: "italic" },
+  ],
   variable: "--font-pres-serif",
+  display: "swap",
 });
 
-const sans = Jost({
-  weight: ["300", "400"],
-  subsets: ["latin"],
+const sans = localFont({
+  src: "../../fonts/jost-latin.woff2",
+  weight: "100 900",
   variable: "--font-pres-sans",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
